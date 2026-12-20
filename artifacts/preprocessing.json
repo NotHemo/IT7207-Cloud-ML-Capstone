@@ -1,0 +1,77 @@
+{
+  "raw_fields": [
+    "Type",
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "feature_order": [
+    "Type_L",
+    "Type_M",
+    "Type_H",
+    "air_temperature_K",
+    "process_temperature_K",
+    "rotational_speed_rpm",
+    "torque_Nm",
+    "tool_wear_min"
+  ],
+  "units": {
+    "Air temperature [K]": "kelvin",
+    "Process temperature [K]": "kelvin",
+    "Rotational speed [rpm]": "rpm",
+    "Torque [Nm]": "newton-metre",
+    "Tool wear [min]": "minute"
+  },
+  "type_encoding": {
+    "L": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "M": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "H": [
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "scaling": "none: decision trees split on order, so rescaling would not change them",
+  "training_ranges": {
+    "Air temperature [K]": [
+      295.3,
+      304.5
+    ],
+    "Process temperature [K]": [
+      305.7,
+      313.8
+    ],
+    "Rotational speed [rpm]": [
+      1168,
+      2886
+    ],
+    "Torque [Nm]": [
+      3.8,
+      76.6
+    ],
+    "Tool wear [min]": [
+      0,
+      253
+    ]
+  },
+  "target": "Machine failure",
+  "excluded_columns": [
+    "UDI",
+    "Product ID",
+    "TWF",
+    "HDF",
+    "PWF",
+    "OSF",
+    "RNF"
+  ]
+}

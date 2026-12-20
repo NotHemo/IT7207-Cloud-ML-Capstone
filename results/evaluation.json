@@ -1,0 +1,32 @@
+{
+  "source": "scores returned by the deployed SageMaker model",
+  "model_version": "v1-3e482c03",
+  "threshold": 0.3,
+  "records": 1500,
+  "deployed_model": {
+    "TN": 1440,
+    "FP": 9,
+    "FN": 14,
+    "TP": 37,
+    "accuracy": 0.9847,
+    "precision": 0.8043,
+    "recall": 0.7255,
+    "f1": 0.7629
+  },
+  "majority_baseline": {
+    "always_predicts": 0,
+    "TN": 1449,
+    "FP": 0,
+    "FN": 51,
+    "TP": 0,
+    "accuracy": 0.966,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "consistency": {
+    "rows_compared": 1500,
+    "class_mismatches": 0,
+    "max_abs_score_difference": 1.1102230246251565e-16
+  }
+}

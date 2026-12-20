@@ -1,0 +1,10 @@
+{
+  "recreated_utc": "2026-12-20T20:09:59+00:00",
+  "model_version": "v1-3e482c03",
+  "mode": "endpoint",
+  "new_deployment": true,
+  "startup_seconds": 211.8,
+  "cases_compared": 6,
+  "classes_identical": true,
+  "max_abs_score_difference": 4.163336342344337e-17
+}

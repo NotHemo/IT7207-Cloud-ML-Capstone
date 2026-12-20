@@ -1,0 +1,11 @@
+case,row_index,expected,result,score,predicted_class,actual_class,round_trip_ms,checked_by,pass
+V1,242,accepted; class 0 or 1 with model version,"class 1, v1-3e482c03",0.8245879411697388,1,1,64.0,"client, then AWS",True
+V2,327,accepted; class 0 or 1 with model version,"class 1, v1-3e482c03",0.7958757877349854,1,1,17.8,"client, then AWS",True
+V3,442,accepted; class 0 or 1 with model version,"class 0, v1-3e482c03",0.10615336149930954,0,1,13.5,"client, then AWS",True
+V4,7,accepted; class 0 or 1 with model version,"class 0, v1-3e482c03",4.284864917281084e-05,0,0,14.1,"client, then AWS",True
+V5,9,accepted; class 0 or 1 with model version,"class 0, v1-3e482c03",0.00022699877445120364,0,0,24.4,"client, then AWS",True
+V6,11,accepted; class 0 or 1 with model version,"class 0, v1-3e482c03",0.0021258904598653316,0,0,13.6,"client, then AWS",True
+I1 missing field,,rejected: missing required field,rejected: missing required field: Torque [Nm],,,,,"client only, no AWS call",True
+I2 unsupported Type,,rejected: unsupported Type,"rejected: unsupported Type 'X'; expected one of L, M, H",,,,,"client only, no AWS call",True
+I3 non-numeric,,rejected: is not numeric,rejected: Rotational speed [rpm] is not numeric: 'abc',,,,,"client only, no AWS call",True
+I4 non-finite,,rejected: is not finite,rejected: Air temperature [K] is not finite: 'Infinity',,,,,"client only, no AWS call",True

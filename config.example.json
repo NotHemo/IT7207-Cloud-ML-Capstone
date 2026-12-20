@@ -1,0 +1,9 @@
+{
+  "region": "REPLACE_WITH_APPROVED_REGION",
+  "bucket": "REPLACE_WITH_APPROVED_BUCKET",
+  "prefix": "it7207-capstone",
+  "execution_role": "REPLACE_WITH_APPROVED_ROLE_ARN",
+  "training_instance_type": "ml.m5.large",
+  "inference_instance_type": "ml.m5.large",
+  "image_uri": "REPLACE_WITH_REGISTRY.dkr.ecr.REGION.amazonaws.com/sagemaker-xgboost:3.0-5"
+}

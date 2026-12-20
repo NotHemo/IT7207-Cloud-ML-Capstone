@@ -1,0 +1,27 @@
+{
+  "source": "SageMaker training job",
+  "job_name": "it7207-capstone-1220-195651",
+  "status": "Completed",
+  "image": "sagemaker-xgboost:3.0-5",
+  "instance_type": "ml.m5.large",
+  "instance_count": 1,
+  "hyperparameters": {
+    "eta": "0.1",
+    "eval_metric": "logloss",
+    "max_depth": "5",
+    "num_round": "150",
+    "objective": "binary:logistic",
+    "seed": "42",
+    "subsample": "0.8"
+  },
+  "started": "2026-12-20 19:57:35.365000+00:00",
+  "ended": "2026-12-20 19:59:29.483000+00:00",
+  "training_seconds": 114,
+  "billable_seconds": 114,
+  "final_metrics": {
+    "validation:logloss": 0.049630001187324524,
+    "train:logloss": 0.014050000347197056
+  },
+  "model_tar_bytes": 77490,
+  "model_tar_sha256": "3e482c034663851682519e44e1496fd834f2f0ed7dcf0e051496fb6d905b9598"
+}

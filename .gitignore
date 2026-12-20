@@ -1,0 +1,41 @@
+# Python / IDE
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Credentials and private configuration
+.env
+.env.*
+!.env.example
+.aws/
+credentials
+credentials.*
+*.pem
+*.key
+*.p12
+*.pfx
+config.local.json
+config.private.json
+
+# Raw data (src/prepare.py downloads it again) and private evidence
+/data/*
+!/data/.gitkeep
+/evidence/
+/evidence_private/
+/submission/
+*.log
+*.tar.gz
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+
+# The selected model is small and is published with its manifest
+!/artifacts/model.tar.gz

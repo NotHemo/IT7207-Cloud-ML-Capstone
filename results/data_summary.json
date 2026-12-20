@@ -1,0 +1,72 @@
+{
+  "shape": [
+    10000,
+    14
+  ],
+  "dtypes": {
+    "UDI": "int64",
+    "Product ID": "str",
+    "Type": "str",
+    "Air temperature [K]": "float64",
+    "Process temperature [K]": "float64",
+    "Rotational speed [rpm]": "int64",
+    "Torque [Nm]": "float64",
+    "Tool wear [min]": "int64",
+    "Machine failure": "int64",
+    "TWF": "int64",
+    "HDF": "int64",
+    "PWF": "int64",
+    "OSF": "int64",
+    "RNF": "int64"
+  },
+  "missing_values_total": 0,
+  "duplicate_rows_all_columns": 0,
+  "duplicate_rows_six_inputs": 0,
+  "duplicate_UDI": 0,
+  "type_counts": {
+    "L": 6000,
+    "M": 2997,
+    "H": 1003
+  },
+  "class_distribution": {
+    "rows": 10000,
+    "no_failure_0": 9661,
+    "failure_1": 339,
+    "failure_rate": 0.0339
+  },
+  "label_audit": {
+    "failure_1_but_no_mode_set": 9,
+    "failure_0_but_a_mode_set": 18,
+    "note": "audit only; mode columns are never used as features"
+  },
+  "source": {
+    "url": "https://archive.ics.uci.edu/static/public/601/ai4i+2020+predictive+maintenance+dataset.zip",
+    "doi": "10.24432/C5HS5C",
+    "licence": "CC BY 4.0",
+    "csv_sha256": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e",
+    "downloaded_utc": "2026-12-20T19:26:14+00:00"
+  },
+  "split": {
+    "seed": 42,
+    "method": "stratified 70/15/15",
+    "manifest_sha256": "38587ce930a714f611eb34cf7a390858c6cee64e40dd0d7dea101523bf77231d",
+    "train": {
+      "rows": 7000,
+      "no_failure_0": 6763,
+      "failure_1": 237,
+      "failure_rate": 0.0339
+    },
+    "validation": {
+      "rows": 1500,
+      "no_failure_0": 1449,
+      "failure_1": 51,
+      "failure_rate": 0.034
+    },
+    "test": {
+      "rows": 1500,
+      "no_failure_0": 1449,
+      "failure_1": 51,
+      "failure_rate": 0.034
+    }
+  }
+}

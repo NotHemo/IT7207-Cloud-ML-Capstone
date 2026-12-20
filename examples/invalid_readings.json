@@ -1,0 +1,49 @@
+[
+  {
+    "case": "I1 missing field",
+    "reading": {
+      "Type": "L",
+      "Air temperature [K]": 298.0,
+      "Process temperature [K]": 308.2,
+      "Rotational speed [rpm]": 1348,
+      "Tool wear [min]": 202
+    },
+    "expected_error": "missing required field"
+  },
+  {
+    "case": "I2 unsupported Type",
+    "reading": {
+      "Type": "X",
+      "Air temperature [K]": 298.0,
+      "Process temperature [K]": 308.2,
+      "Rotational speed [rpm]": 1348,
+      "Torque [Nm]": 58.8,
+      "Tool wear [min]": 202
+    },
+    "expected_error": "unsupported Type"
+  },
+  {
+    "case": "I3 non-numeric",
+    "reading": {
+      "Type": "L",
+      "Air temperature [K]": 298.0,
+      "Process temperature [K]": 308.2,
+      "Rotational speed [rpm]": "abc",
+      "Torque [Nm]": 58.8,
+      "Tool wear [min]": 202
+    },
+    "expected_error": "is not numeric"
+  },
+  {
+    "case": "I4 non-finite",
+    "reading": {
+      "Type": "L",
+      "Air temperature [K]": "Infinity",
+      "Process temperature [K]": 308.2,
+      "Rotational speed [rpm]": 1348,
+      "Torque [Nm]": 58.8,
+      "Tool wear [min]": 202
+    },
+    "expected_error": "is not finite"
+  }
+]

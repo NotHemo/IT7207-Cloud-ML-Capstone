@@ -1,0 +1,8 @@
+# For the SageMaker notebook instance (Python 3.10). Same xgboost as the 3.0-5 training container.
+xgboost==3.0.5
+numpy==2.2.6
+pandas==2.3.3
+scikit-learn==1.7.2
+matplotlib==3.10.8
+boto3
+pytest

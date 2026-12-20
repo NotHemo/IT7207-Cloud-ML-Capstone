@@ -1,0 +1,41 @@
+{
+  "split": "validation",
+  "reason_for_change": "A missed failure is assumed to cost the workshop more than an extra inspection, and failures are only 3.4% of records, so a lower threshold may catch more of them. It reuses the same saved model, so any difference comes from the threshold alone and no second training job is paid for.",
+  "selection_rule": "Keep the threshold with the higher validation F1 for class 1; if tied, the higher recall.",
+  "majority_baseline": {
+    "always_predicts": 0,
+    "TN": 1449,
+    "FP": 0,
+    "FN": 51,
+    "TP": 0,
+    "accuracy": 0.966,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "original": {
+    "threshold": 0.5,
+    "TN": 1442,
+    "FP": 7,
+    "FN": 17,
+    "TP": 34,
+    "accuracy": 0.984,
+    "precision": 0.8293,
+    "recall": 0.6667,
+    "f1": 0.7391,
+    "load_and_score_ms": 5.6
+  },
+  "changed": {
+    "threshold": 0.3,
+    "TN": 1438,
+    "FP": 11,
+    "FN": 13,
+    "TP": 38,
+    "accuracy": 0.984,
+    "precision": 0.7755,
+    "recall": 0.7451,
+    "f1": 0.76,
+    "load_and_score_ms": 3.2
+  },
+  "selected_threshold": 0.3
+}

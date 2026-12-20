@@ -1,0 +1,26 @@
+{
+  "model_version": "v1-3e482c03",
+  "threshold": 0.3,
+  "decision_rule": "class 1 when score >= threshold",
+  "score_meaning": "uncalibrated model output between 0 and 1; not a probability of failure",
+  "model_tar_sha256": "3e482c034663851682519e44e1496fd834f2f0ed7dcf0e051496fb6d905b9598",
+  "booster_sha256": "250a61cb4a6cdc2dddce309c70a0ec5189452e972a8da9e16956c04cea4c7a0f",
+  "preprocessing_sha256": "eaffcb2b5b04897d578bc22599af37099a5401f0a00c683b1ee070c32867ea04",
+  "dataset_sha256": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e",
+  "container": "sagemaker-xgboost:3.0-5",
+  "hyperparameters": {
+    "eta": "0.1",
+    "eval_metric": "logloss",
+    "max_depth": "5",
+    "num_round": "150",
+    "objective": "binary:logistic",
+    "seed": "42",
+    "subsample": "0.8"
+  },
+  "local_versions": {
+    "python": "3.10.20",
+    "xgboost": "3.0.5",
+    "numpy": "2.2.6"
+  },
+  "frozen_utc": "2026-12-20T20:00:27+00:00"
+}
