@@ -106,6 +106,9 @@ The baseline is 96.6% accurate and finds no failures, so accuracy alone is misle
 - **Cleanup:** both endpoints and endpoint configurations were deleted. The sandbox role could not delete model
   definitions or S3 objects; ending the lab removed them.
 
+A second session redeployed the same model from `notebooks/capstone_demo.ipynb`, which shows each step with its
+output; its 1,500 test scores matched the first session exactly.
+
 To check the evaluation locally: `python -m src.evaluate` (needs the data from `python -m src.prepare`).
 
 ## Limits
