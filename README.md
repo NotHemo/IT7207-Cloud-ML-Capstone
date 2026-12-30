@@ -97,6 +97,8 @@ version `v1-3e482c03` (first 8 characters of the model file's SHA-256).
 
 The baseline is 96.6% accurate and finds no failures, so accuracy alone is misleading here.
 
+<img src="results/plot_confusion_matrix.png" alt="Confusion matrix for the deployed model: 1,440 true negatives, 9 false alarms, 14 missed failures, 37 true positives" width="420">
+
 - **Cases:** 6 valid and 4 invalid readings all behaved as expected (`results/case_results.csv`). Invalid readings
   are rejected by the client before any AWS call.
 - **Consistency:** all 1,500 cloud scores match the saved model loaded locally; the largest difference was 1.1e-16.
