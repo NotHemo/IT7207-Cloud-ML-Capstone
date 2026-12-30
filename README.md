@@ -67,7 +67,8 @@ python -m src.cleanup
 - `preflight` is read-only, apart from writing and reading back one small test file in the bucket. It writes
   `config.local.json`, which Git ignores; `config.example.json` shows the fields. `--notebook` reads the role from a
   notebook instance when IAM is closed, as in the AWS Academy sandbox.
-- These commands were run from a terminal on the sandbox's SageMaker notebook instance, which supplies credentials.
+- These commands ran on the sandbox's SageMaker notebook instance, which supplies credentials. After training, the
+  deployment, tests, recreation and cleanup ran from `notebooks/capstone_demo.ipynb`, which shows each step's output.
 - `train` runs one job, capped at 15 minutes, and downloads the model.
 - `recreate` deletes the deployment, rebuilds it from `artifacts/model.tar.gz` and predicts again.
 - `cleanup` deletes only what this project created. Add `--s3` after exporting to remove its S3 files too.
@@ -102,14 +103,11 @@ The baseline is 96.6% accurate and finds no failures, so accuracy alone is misle
 - **Cases:** 6 valid and 4 invalid readings all behaved as expected (`results/case_results.csv`). Invalid readings
   are rejected by the client before any AWS call.
 - **Consistency:** all 1,500 cloud scores match the saved model loaded locally; the largest difference was 1.1e-16.
-- **Timing:** median single request 13.0 ms over 20 requests (11.2 to 23.2 ms), measured from the notebook in the same
-  region. The endpoint took about 212 s to start.
+- **Timing:** median single request 59.7 ms over 20 requests (55.8 to 68.1 ms), measured from the notebook in the same
+  region. The endpoint took about 212 s to start, and 227 s when recreated.
 - **Recreation:** the endpoint was deleted, rebuilt from `artifacts/model.tar.gz` and gave identical classes.
 - **Cleanup:** both endpoints and endpoint configurations were deleted. The sandbox role could not delete model
   definitions or S3 objects; ending the lab removed them.
-
-A second session redeployed the same model from `notebooks/capstone_demo.ipynb`, which shows each step with its
-output; its 1,500 test scores matched the first session exactly.
 
 To check the evaluation locally: `python -m src.evaluate` (needs the data from `python -m src.prepare`).
 
